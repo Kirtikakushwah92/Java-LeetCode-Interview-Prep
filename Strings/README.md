@@ -10,3 +10,4 @@ coding problems solved using Java.
 3. Stone Removal Game - 3360
 4. Valid Anagram - 242
 5. Reverse Vowels of a String - 345
+6. First Unique Character in a String - 387
